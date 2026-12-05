@@ -28,12 +28,12 @@ Array objek sepanjang edge/path - jarak dibagi rata atau jarak tetap, dengan dia
 
 1. Tutup SketchUp.
 2. Extension Manager > Install Extension -> pilih `dist/chiisa_patharray_v0.2.1.rbz`.
-3. Atau salin manual: `chiisa_patharray.rbz` dan folder `chiisa_patharray/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
+3. Atau salin manual: `chiisa_patharray.rb` dan folder `chiisa_patharray/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
 
 ## Struktur
 
 ```text
-chiisa_patharray.rb        # loader extension
+chiisa_patharray.rb           # loader extension
 chiisa_patharray/          # modul plugin + ikon
 _test/                     # uji headless (tanpa SketchUp)
 dist/                      # riwayat rbz
