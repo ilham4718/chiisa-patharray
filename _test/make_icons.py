@@ -3,7 +3,7 @@
 import os
 from PIL import Image, ImageDraw
 
-OUT = r"D:\AI PROJECT\sketchup\chiisa_patharray_src\chiisa_patharray\icons"
+OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "chiisa_patharray", "icons"))
 
 ROAD = (45, 125, 224)
 BLOCK = (34, 181, 115)
